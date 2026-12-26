@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="boardGrad" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#27362d"/>
+      <stop offset="70%" stop-color="#1a231e"/>
+      <stop offset="100%" stop-color="#111814"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(238,242,236,0.06)" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Full-bleed opaque chalkboard background (rx="0" for clean iOS corners) -->
+  <rect x="0" y="0" width="512" height="512" rx="0" fill="url(#boardGrad)"/>
+  <rect x="0" y="0" width="512" height="512" fill="url(#grid)"/>
+
+  <!-- Subtle chalk frame -->
+  <rect x="24" y="24" width="464" height="464" rx="28" fill="none" stroke="rgba(238,242,236,0.16)" stroke-width="4" stroke-dasharray="18 10"/>
+
+  <!-- Red steel girder truss across bottom-left to bottom-right -->
+  <g transform="rotate(-11 256 355)">
+    <rect x="-20" y="344" width="552" height="48" fill="#8b2b22" opacity="0.55" transform="translate(0 7)"/>
+    <rect x="-10" y="340" width="532" height="10" rx="3" fill="#e25546"/>
+    <rect x="-10" y="378" width="532" height="10" rx="3" fill="#c43a2e"/>
+    <!-- Truss diagonals -->
+    <g stroke="#ef695a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M12 380 L48 348 L84 380 L120 348 L156 380 L192 348 L228 380 L264 348 L300 380 L336 348 L372 380 L408 348 L444 380 L480 348 L516 380"/>
+    </g>
+    <!-- Rivets -->
+    <g fill="#f9c2b8" opacity="0.85">
+      <circle cx="48" cy="345" r="2.5"/><circle cx="120" cy="345" r="2.5"/><circle cx="192" cy="345" r="2.5"/>
+      <circle cx="264" cy="345" r="2.5"/><circle cx="336" cy="345" r="2.5"/><circle cx="408" cy="345" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- Subtle chalk motion lines -->
+  <g stroke="rgba(238,242,236,0.55)" stroke-width="5" stroke-linecap="round">
+    <line x1="88" y1="246" x2="146" y2="236"/>
+    <line x1="66" y1="278" x2="132" y2="266"/>
+    <line x1="104" y1="308" x2="152" y2="299"/>
+  </g>
+
+  <!-- Yellow banana collectible floating ahead -->
+  <g transform="translate(394 176) rotate(22)">
+    <path d="M-26,-20 C24,-34 46,8 22,42 C10,58 -16,60 -28,50 C-8,46 8,28 8,6 C8,-12 -6,-18 -26,-20 Z" fill="#ffd43b" stroke="#fff3b0" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-22,-16 C12,-24 28,2 16,32" fill="none" stroke="#fff8d6" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <rect x="-32" y="-26" width="12" height="10" rx="3" fill="#6b4423"/>
+  </g>
+
+  <!-- Sparkle accents -->
+  <g fill="#f4c542">
+    <path d="M138 112 L144 128 L160 134 L144 140 L138 156 L132 140 L116 134 L132 128 Z"/>
+    <circle cx="332" cy="116" r="6" fill="#eef2ec" opacity="0.8"/>
+    <circle cx="432" cy="272" r="5" fill="#5ee0a8" opacity="0.85"/>
+  </g>
+
+  <!-- Spring-triangle cart tilted along girder -->
+  <g transform="translate(242 252) rotate(-11)">
+    <!-- 3 spring coils connecting lw(-64,54), rw(64,54), head(0,-66) -->
+    <g fill="none" stroke="#eef2ec" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Bottom spring -->
+      <path d="M-64 54 L-44 54 L-34 38 L-20 70 L-6 38 L8 70 L22 38 L34 70 L44 54 L64 54"/>
+      <!-- Left spring -->
+      <path d="M-64 54 L-54 36 L-64 20 L-32 12 L-44 -10 L-14 -18 L-26 -38 L-10 -48 L0 -66"/>
+      <!-- Right spring -->
+      <path d="M64 54 L54 36 L64 20 L32 12 L44 -10 L14 -18 L26 -38 L10 -48 L0 -66"/>
+    </g>
+
+    <!-- Left wheel -->
+    <g transform="translate(-64 54)">
+      <circle r="34" fill="#1d2621" stroke="#eef2ec" stroke-width="8"/>
+      <circle r="22" fill="none" stroke="#d9483b" stroke-width="5"/>
+      <path d="M-24 0 L24 0 M0 -24 L0 24 M-17 -17 L17 17 M17 -17 L-17 17" stroke="#eef2ec" stroke-width="4" stroke-linecap="round"/>
+      <circle r="8" fill="#f4c542"/>
+    </g>
+
+    <!-- Right wheel -->
+    <g transform="translate(64 54)">
+      <circle r="34" fill="#1d2621" stroke="#eef2ec" stroke-width="8"/>
+      <circle r="22" fill="none" stroke="#d9483b" stroke-width="5"/>
+      <path d="M-24 0 L24 0 M0 -24 L0 24 M-17 -17 L17 17 M17 -17 L-17 17" stroke="#eef2ec" stroke-width="4" stroke-linecap="round"/>
+      <circle r="8" fill="#f4c542"/>
+    </g>
+
+    <!-- Head / Helmet driver -->
+    <g transform="translate(0 -66)">
+      <circle r="40" fill="#eef2ec" stroke="#1d2621" stroke-width="5"/>
+      <!-- Helmet band -->
+      <path d="M-38 -8 A40 40 0 0 1 38 -8 L32 2 Q0 -12 -32 2 Z" fill="#d9483b"/>
+      <rect x="-12" y="-34" width="24" height="12" rx="6" fill="#ffd43b"/>
+      <!-- Expressive eyes -->
+      <ellipse cx="-13" cy="6" rx="5.5" ry="7.5" fill="#1a231e"/>
+      <ellipse cx="13" cy="6" rx="5.5" ry="7.5" fill="#1a231e"/>
+      <circle cx="-11" cy="3.5" r="2" fill="#ffffff"/>
+      <circle cx="15" cy="3.5" r="2" fill="#ffffff"/>
+      <!-- Happy determined smile -->
+      <path d="M-12 20 Q0 31 12 20" fill="none" stroke="#1a231e" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
